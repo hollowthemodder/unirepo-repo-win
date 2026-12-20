@@ -6,7 +6,7 @@
   "architecture": "x86_64",
   "format": "zip",
   "download_url": "https://github.com/hollowthemodder/eartag-rs/releases/download/v0.1.3/eartag-rs-0.1.3-windows-x64.zip",
-  "sha256": "9c97041a07da33e391884a6992cbe420bb718323f342a88872806a7c8cba966e",
+  "sha256": "3d43cfefa77dacdc7851e93e3dc3c691b70d5ccfc58a6e1b4a9c78dc0ccf59b1",
   "dependencies": [],
   "homepage": "https://github.com/hollowthemodder/eartag-rs",
   "executable": "eartag-rs.exe",
