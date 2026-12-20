@@ -299,9 +299,9 @@
     },
     {
       "name": "spotiflac",
-      "version": "latest",
+      "version": "1.0.9",
       "description": "Cross-platform lossless music metadata and archival utility (Windows)",
-      "format": "winget",
+      "format": "exe",
       "architecture": "x86_64"
     },
     {
