@@ -299,9 +299,9 @@
     },
     {
       "name": "spotiflac",
-      "version": "1.0.9",
+      "version": "5.2.7",
       "description": "Cross-platform lossless music metadata and archival utility (Windows)",
-      "format": "exe",
+      "format": "zip",
       "architecture": "x86_64"
     },
     {
