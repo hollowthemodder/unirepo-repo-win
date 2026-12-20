@@ -1,21 +1,23 @@
-{
-  "name": "bruno",
-  "version": "latest",
-  "description": "Fast, Git-friendly open-source API client (Postman/Insomnia alternative)",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Bruno/Bruno",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.usebruno.com",
-  "executable": "Bruno.Bruno",
-  "desktop_entry": {
-    "name": "Bruno",
-    "comment": "Fast, Git-friendly open-source API client (Postman/Insomnia alternative)",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "bruno",
+    "version":  "4.4.0",
+    "description":  "Fast, Git-friendly open-source API client (Postman/Insomnia alternative)",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://github.com/usebruno/bruno/releases/download/v4.4.0/bruno_4.4.0_x64_win.msi",
+    "sha256":  "c3c8e78d42913d811dbcba3c697d1b0d7df112157c1bd7be257819906fb70848",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.usebruno.com",
+    "executable":  "Bruno.exe",
+    "desktop_entry":  {
+                          "name":  "Bruno",
+                          "comment":  "Fast, Git-friendly open-source API client (Postman/Insomnia alternative)",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

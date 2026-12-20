@@ -1,21 +1,26 @@
-{
-  "name": "bitwarden",
-  "version": "latest",
-  "description": "Open-source password manager for individuals, teams, and organizations",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Bitwarden/Bitwarden",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://bitwarden.com",
-  "executable": "Bitwarden.Bitwarden",
-  "desktop_entry": {
-    "name": "Bitwarden",
-    "comment": "Open-source password manager for individuals, teams, and organizations",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "bitwarden",
+    "version":  "2026.11.2",
+    "description":  "Open-source password manager for individuals, teams, and organizations",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://github.com/bitwarden/clients/releases/download/desktop-v2026.11.2/bit-Bitwarden-Installer-2026.11.2.exe",
+    "sha256":  "65157dea2e151991def58700d8ccd0728d10873c84867c9d4a54319403cb81ca",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://bitwarden.com",
+    "executable":  "Bitwarden.exe",
+    "desktop_entry":  {
+                          "name":  "Bitwarden",
+                          "comment":  "Open-source password manager for individuals, teams, and organizations",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "/S"
+                     ]
 }

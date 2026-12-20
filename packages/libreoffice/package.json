@@ -1,21 +1,23 @@
-{
-  "name": "libreoffice",
-  "version": "latest",
-  "description": "Free and open-source office suite (Writer, Calc, Impress, Draw, Math, Base)",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/TheDocumentFoundation/LibreOffice",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.libreoffice.org",
-  "executable": "TheDocumentFoundation.LibreOffice",
-  "desktop_entry": {
-    "name": "Libreoffice",
-    "comment": "Free and open-source office suite (Writer, Calc, Impress, Draw, Math, Base)",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "libreoffice",
+    "version":  "26.8.3",
+    "description":  "Free and open-source office suite (Writer, Calc, Impress, Draw, Math, Base)",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://download.documentfoundation.org/libreoffice/stable/26.8.3/win/x86_64/LibreOffice_26.8.3_Win_x86-64.msi",
+    "sha256":  "0e6918c273eabbdbbd800ee0dacbbf130a14c13c2e4cec861b06dd59e015bf94",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.libreoffice.org",
+    "executable":  "C:\\Program Files\\LibreOffice\\program\\soffice.exe",
+    "desktop_entry":  {
+                          "name":  "Libreoffice",
+                          "comment":  "Free and open-source office suite (Writer, Calc, Impress, Draw, Math, Base)",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

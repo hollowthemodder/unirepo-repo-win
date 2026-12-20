@@ -1,21 +1,23 @@
-{
-  "name": "microsoft-edge",
-  "version": "latest",
-  "description": "Fast and secure web browser by Microsoft",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Microsoft/Edge",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.microsoft.com/edge",
-  "executable": "Microsoft.Edge",
-  "desktop_entry": {
-    "name": "Microsoft Edge",
-    "comment": "Fast and secure web browser by Microsoft",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "microsoft-edge",
+    "version":  "159.0.4402.70",
+    "description":  "Fast and secure web browser by Microsoft",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://download.microsoft.com/download/95817642-04c6-4382-ac01-c00310522ce2/MicrosoftEdgeEnterpriseX64.msi",
+    "sha256":  "6c6096d6b599bc4d1b7b4b7eadc6ff8b727c7b3f31f2c01fe153e4467b9df261",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.microsoft.com/edge",
+    "executable":  "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
+    "desktop_entry":  {
+                          "name":  "Microsoft Edge",
+                          "comment":  "Fast and secure web browser by Microsoft",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

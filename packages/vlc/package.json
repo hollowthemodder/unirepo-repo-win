@@ -1,21 +1,23 @@
-{
-  "name": "vlc",
-  "version": "latest",
-  "description": "Free and open-source cross-platform multimedia player",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/VideoLAN/VLC",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.videolan.org",
-  "executable": "VideoLAN.VLC",
-  "desktop_entry": {
-    "name": "Vlc",
-    "comment": "Free and open-source cross-platform multimedia player",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "vlc",
+    "version":  "3.0.24",
+    "description":  "Free and open-source cross-platform multimedia player",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://download.videolan.org/pub/videolan/vlc/3.0.24/win64/vlc-3.0.24-win64.msi",
+    "sha256":  "22172095ce4c2d5f5b600bb4c142d78105db29a77fa59a931941876f3b20f6d0",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.videolan.org",
+    "executable":  "C:\\Program Files\\VideoLAN\\VLC\\vlc.exe",
+    "desktop_entry":  {
+                          "name":  "Vlc",
+                          "comment":  "Free and open-source cross-platform multimedia player",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

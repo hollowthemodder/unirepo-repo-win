@@ -1,21 +1,27 @@
-{
-  "name": "antigravity-ide",
-  "version": "latest",
-  "description": "Google Antigravity multi-agent orchestration IDE",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Google/Antigravity",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://antigravity.google",
-  "executable": "Google.Antigravity",
-  "desktop_entry": {
-    "name": "Antigravity Ide",
-    "comment": "Google Antigravity multi-agent orchestration IDE",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "antigravity-ide",
+    "version":  "2.9.1",
+    "description":  "Google Antigravity multi-agent orchestration IDE",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.9.1-4871453687021568/windows-x64/Antigravity-x64.exe",
+    "sha256":  "84a6cdcb0136f887b599a62b70b9b0a8d3a621224fc167a1f53033ee600409cd",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://antigravity.google",
+    "executable":  "C:\\Users\\Public\\Antigravity\\Antigravity.exe",
+    "desktop_entry":  {
+                          "name":  "Antigravity Ide",
+                          "comment":  "Google Antigravity multi-agent orchestration IDE",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "/VERYSILENT",
+                         "/NORESTART"
+                     ]
 }

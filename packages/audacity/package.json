@@ -1,21 +1,23 @@
-{
-  "name": "audacity",
-  "version": "latest",
-  "description": "Free, open-source, cross-platform audio editor and recorder",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Audacity/Audacity",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.audacityteam.org",
-  "executable": "Audacity.Audacity",
-  "desktop_entry": {
-    "name": "Audacity",
-    "comment": "Free, open-source, cross-platform audio editor and recorder",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "audacity",
+    "version":  "4.0.2",
+    "description":  "Free, open-source, cross-platform audio editor and recorder",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://github.com/audacity/audacity/releases/download/Audacity-4.0.2/audacity-win-4.0.2-x86_64.msi",
+    "sha256":  "ff6cad670befee96fee563056965fa5e17bfa8c7ea3aba10c461c18799409e22",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.audacityteam.org",
+    "executable":  "C:\\Program Files\\Audacity\\Audacity.exe",
+    "desktop_entry":  {
+                          "name":  "Audacity",
+                          "comment":  "Free, open-source, cross-platform audio editor and recorder",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

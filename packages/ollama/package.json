@@ -1,21 +1,23 @@
-{
-  "name": "ollama",
-  "version": "latest",
-  "description": "Get up and running with large language models locally",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Ollama/Ollama",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://ollama.com",
-  "executable": "Ollama.Ollama",
-  "desktop_entry": {
-    "name": "Ollama",
-    "comment": "Get up and running with large language models locally",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "ollama",
+    "version":  "0.40.25",
+    "description":  "Get up and running with large language models locally",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "zip",
+    "download_url":  "https://github.com/ollama/ollama/releases/download/v0.40.25/ollama-windows-amd64.zip",
+    "sha256":  "200af8fb0c11526e1f35fff6302edd18908e571da77d30a228eeed49a73b0ec1",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://ollama.com",
+    "executable":  "ollama.exe",
+    "desktop_entry":  {
+                          "name":  "Ollama",
+                          "comment":  "Get up and running with large language models locally",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

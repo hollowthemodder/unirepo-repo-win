@@ -1,21 +1,26 @@
-{
-  "name": "curseforge",
-  "version": "latest",
-  "description": "Mod manager for Minecraft, World of Warcraft, and more",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Overwolf/CurseForge",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.curseforge.com",
-  "executable": "Overwolf.CurseForge",
-  "desktop_entry": {
-    "name": "Curseforge",
-    "comment": "Mod manager for Minecraft, World of Warcraft, and more",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "curseforge",
+    "version":  "0.220.1",
+    "description":  "Mod manager for Minecraft, World of Warcraft, and more",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://curseforge.overwolf.com/downloads/curseforge-latest-win64.exe",
+    "sha256":  "dd450e0f6ef4e653b828a6ae802d545bfb22b80bdec887b1d78c72910dc1012f",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.curseforge.com",
+    "executable":  "CurseForge.exe",
+    "desktop_entry":  {
+                          "name":  "Curseforge",
+                          "comment":  "Mod manager for Minecraft, World of Warcraft, and more",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "/S"
+                     ]
 }

@@ -1,21 +1,26 @@
-{
-  "name": "zen-browser",
-  "version": "latest",
-  "description": "Privacy-focused, customizable Firefox-based web browser",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Zen-Team/Zen-Browser",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://zen-browser.app",
-  "executable": "Zen-Team.Zen-Browser",
-  "desktop_entry": {
-    "name": "Zen Browser",
-    "comment": "Privacy-focused, customizable Firefox-based web browser",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "zen-browser",
+    "version":  "1.27.1b",
+    "description":  "Privacy-focused, customizable Firefox-based web browser",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://github.com/zen-browser/desktop/releases/download/1.27.1b/zen.installer.exe",
+    "sha256":  "fd6c2a5143868c7600bd6903f1d08c79932c03cb0fad624472586c1d7f0db37e",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://zen-browser.app",
+    "executable":  "C:\\Program Files\\Zen Browser\\zen.exe",
+    "desktop_entry":  {
+                          "name":  "Zen Browser",
+                          "comment":  "Privacy-focused, customizable Firefox-based web browser",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "-ms"
+                     ]
 }

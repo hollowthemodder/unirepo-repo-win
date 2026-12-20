@@ -1,21 +1,23 @@
-{
-  "name": "inkscape",
-  "version": "latest",
-  "description": "Professional vector graphics editor",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Inkscape/Inkscape",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://inkscape.org",
-  "executable": "Inkscape.Inkscape",
-  "desktop_entry": {
-    "name": "Inkscape",
-    "comment": "Professional vector graphics editor",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "inkscape",
+    "version":  "1.4",
+    "description":  "Professional vector graphics editor",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://media.inkscape.org/dl/resources/file/inkscape-1.4_2024-10-11_86a8ad7-x64.msi",
+    "sha256":  "5cbdadd86f5e1b102775ee41692745693bfb8300bc8141e726dae555f78196bf",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://inkscape.org",
+    "executable":  "C:\\Program Files\\Inkscape\\bin\\inkscape.exe",
+    "desktop_entry":  {
+                          "name":  "Inkscape",
+                          "comment":  "Professional vector graphics editor",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

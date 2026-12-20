@@ -1,21 +1,23 @@
-{
-  "name": "musescore",
-  "version": "latest",
-  "description": "Create, play, and print beautiful sheet music",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Musescore/Musescore",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://musescore.org",
-  "executable": "Musescore.Musescore",
-  "desktop_entry": {
-    "name": "Musescore",
-    "comment": "Create, play, and print beautiful sheet music",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "musescore",
+    "version":  "4.7.8",
+    "description":  "Create, play, and print beautiful sheet music",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://github.com/musescore/MuseScore/releases/download/v4.7.8/MuseScore-Studio-4.7.8.261202124-x86_64.msi",
+    "sha256":  "1c0e0b3d25c5ca67aaffef0e6930a04c52e1e2c75c94170902bcff8b33c12dad",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://musescore.org",
+    "executable":  "C:\\Program Files\\MuseScore 4\\bin\\MuseScore4.exe",
+    "desktop_entry":  {
+                          "name":  "Musescore",
+                          "comment":  "Create, play, and print beautiful sheet music",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

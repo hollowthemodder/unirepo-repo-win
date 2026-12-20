@@ -1,21 +1,26 @@
-{
-  "name": "lm-studio",
-  "version": "latest",
-  "description": "LM Studio - Discover, download, and run local LLMs privately",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/ElementLabs/LMStudio",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://lmstudio.ai",
-  "executable": "ElementLabs.LMStudio",
-  "desktop_entry": {
-    "name": "Lm Studio",
-    "comment": "LM Studio - Discover, download, and run local LLMs privately",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "lm-studio",
+    "version":  "0.4.9",
+    "description":  "LM Studio - Discover, download, and run local LLMs privately",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://installers.lmstudio.ai/win32/x64/0.4.9-1/LM-Studio-0.4.9-1-x64.exe",
+    "sha256":  "248f065a587a6b23310fc2508ea67691098b03b8584170625be35a7e44d628ca",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://lmstudio.ai",
+    "executable":  "LM Studio.exe",
+    "desktop_entry":  {
+                          "name":  "Lm Studio",
+                          "comment":  "LM Studio - Discover, download, and run local LLMs privately",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "/S"
+                     ]
 }

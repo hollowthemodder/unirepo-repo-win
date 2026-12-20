@@ -1,21 +1,23 @@
-{
-  "name": "blender",
-  "version": "latest",
-  "description": "Free and open-source 3D creation suite",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/BlenderFoundation/Blender",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.blender.org",
-  "executable": "BlenderFoundation.Blender",
-  "desktop_entry": {
-    "name": "Blender",
-    "comment": "Free and open-source 3D creation suite",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "blender",
+    "version":  "5.3.1",
+    "description":  "Free and open-source 3D creation suite",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://download.blender.org/release/Blender5.3/blender-5.3.1-windows-x64.msi",
+    "sha256":  "7fee8f729b655c758097c70800d0e9c582f7308b6c619647d1cf0bfbe423e8b0",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.blender.org",
+    "executable":  "C:\\Program Files\\Blender Foundation\\Blender 5.3\\blender.exe",
+    "desktop_entry":  {
+                          "name":  "Blender",
+                          "comment":  "Free and open-source 3D creation suite",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

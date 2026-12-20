@@ -1,21 +1,23 @@
-{
-  "name": "vscodium",
-  "version": "latest",
-  "description": "Community-driven, freely-licensed binary distribution of VS Code",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/VSCodium/VSCodium",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://vscodium.com",
-  "executable": "VSCodium.VSCodium",
-  "desktop_entry": {
-    "name": "Vscodium",
-    "comment": "Community-driven, freely-licensed binary distribution of VS Code",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "vscodium",
+    "version":  "1.143.17232",
+    "description":  "Community-driven, freely-licensed binary distribution of VS Code",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://github.com/VSCodium/vscodium/releases/download/1.143.17232/VSCodium-x64-1.143.17232.msi",
+    "sha256":  "ba4f95e173f82f09a39b96783f6006cde8b957ef631b73965fce716ae1ae0238",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://vscodium.com",
+    "executable":  "C:\\Program Files\\VSCodium\\VSCodium.exe",
+    "desktop_entry":  {
+                          "name":  "Vscodium",
+                          "comment":  "Community-driven, freely-licensed binary distribution of VS Code",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

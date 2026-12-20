@@ -1,21 +1,26 @@
-{
-  "name": "digikam",
-  "version": "latest",
-  "description": "Advanced open-source digital photo management application",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/KDE/digiKam",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.digikam.org",
-  "executable": "KDE.digiKam",
-  "desktop_entry": {
-    "name": "Digikam",
-    "comment": "Advanced open-source digital photo management application",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "digikam",
+    "version":  "9.2.0",
+    "description":  "Advanced open-source digital photo management application",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://download.kde.org/stable/digikam/9.2.0/digiKam-9.2.0-Qt6-Win64.exe",
+    "sha256":  "fda83ba7720f07dd32e56710f8866f61daa2fa907d0cd62d224ab59020910c64",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.digikam.org",
+    "executable":  "C:\\Program Files\\digiKam\\digikam.exe",
+    "desktop_entry":  {
+                          "name":  "Digikam",
+                          "comment":  "Advanced open-source digital photo management application",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "/S"
+                     ]
 }

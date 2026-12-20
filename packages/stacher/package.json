@@ -1,21 +1,26 @@
-{
-  "name": "stacher",
-  "version": "latest",
-  "description": "Modern YouTube and media downloader powered by yt-dlp",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Stacher/Stacher",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://stacher.io",
-  "executable": "Stacher.Stacher",
-  "desktop_entry": {
-    "name": "Stacher",
-    "comment": "Modern YouTube and media downloader powered by yt-dlp",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "stacher",
+    "version":  "7.1.6",
+    "description":  "Modern YouTube and media downloader powered by yt-dlp",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://s7-releases.stacher-cloud.com/s7-releases/stacher-7.1.6-setup.exe",
+    "sha256":  "87e0c5a023f6579a0cc46e9d4d585674375b4a5328525fff49721cf624bf4e82",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://stacher.io",
+    "executable":  "Stacher.exe",
+    "desktop_entry":  {
+                          "name":  "Stacher",
+                          "comment":  "Modern YouTube and media downloader powered by yt-dlp",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "/S"
+                     ]
 }

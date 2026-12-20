@@ -1,21 +1,23 @@
-{
-  "name": "drawio",
-  "version": "latest",
-  "description": "diagrams.net (draw.io) desktop diagramming and flowchart application",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/JGraph/Draw",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.drawio.com",
-  "executable": "JGraph.Draw",
-  "desktop_entry": {
-    "name": "Drawio",
-    "comment": "diagrams.net (draw.io) desktop diagramming and flowchart application",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "drawio",
+    "version":  "32.8.8",
+    "description":  "diagrams.net (draw.io) desktop diagramming and flowchart application",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8.msi",
+    "sha256":  "247d38de01a18f8af0e01ab90562449c59d6a2fe587dafad179a9744a6b4c4b0",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.drawio.com",
+    "executable":  "C:\\Program Files\\draw.io\\draw.io.exe",
+    "desktop_entry":  {
+                          "name":  "Drawio",
+                          "comment":  "diagrams.net (draw.io) desktop diagramming and flowchart application",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

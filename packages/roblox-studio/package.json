@@ -1,21 +1,26 @@
-{
-  "name": "roblox-studio",
-  "version": "latest",
-  "description": "Roblox Studio for Windows (replaces Linux Vinegar)",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Roblox/RobloxStudio",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://create.roblox.com",
-  "executable": "Roblox.RobloxStudio",
-  "desktop_entry": {
-    "name": "Roblox Studio",
-    "comment": "Roblox Studio for Windows (replaces Linux Vinegar)",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "roblox-studio",
+    "version":  "1.6.3.172",
+    "description":  "Roblox Studio for Windows (replaces Linux Vinegar)",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://setup.rbxcdn.com/RobloxStudioInstaller.exe",
+    "sha256":  "a0c1bb12fc1a78ffd74fa28442bbd8c54bc0933fa65c61b2605bb2011b108533",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://create.roblox.com",
+    "executable":  "RobloxStudioBeta.exe",
+    "desktop_entry":  {
+                          "name":  "Roblox Studio",
+                          "comment":  "Roblox Studio for Windows (replaces Linux Vinegar)",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "-install"
+                     ]
 }

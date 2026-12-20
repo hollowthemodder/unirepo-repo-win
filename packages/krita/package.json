@@ -1,21 +1,26 @@
-{
-  "name": "krita",
-  "version": "latest",
-  "description": "Professional free and open-source digital painting application",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/KDE/Krita",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://krita.org",
-  "executable": "KDE.Krita",
-  "desktop_entry": {
-    "name": "Krita",
-    "comment": "Professional free and open-source digital painting application",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "krita",
+    "version":  "5.3.5",
+    "description":  "Professional free and open-source digital painting application",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://download.kde.org/stable/krita/5.3.5/krita-x64-5.3.5-setup.exe",
+    "sha256":  "c21930c3d409519a873d3de9793068df954c21a4209c3ac42ef7732f82beaf27",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://krita.org",
+    "executable":  "C:\\Program Files\\Krita (x64)\\bin\\krita.exe",
+    "desktop_entry":  {
+                          "name":  "Krita",
+                          "comment":  "Professional free and open-source digital painting application",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "/S"
+                     ]
 }

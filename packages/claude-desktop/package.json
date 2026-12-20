@@ -1,21 +1,26 @@
-{
-  "name": "claude-desktop",
-  "version": "latest",
-  "description": "Claude Desktop for Windows",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Anthropic/Claude",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://claude.ai/download",
-  "executable": "Anthropic.Claude",
-  "desktop_entry": {
-    "name": "Claude Desktop",
-    "comment": "Claude Desktop for Windows",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "claude-desktop",
+    "version":  "6.28899.6",
+    "description":  "Claude Desktop for Windows",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "exe",
+    "download_url":  "https://downloads.claude.ai/releases/win32/x64/6.28899.6/Claude-2f5fc59b2d1c672dd9dced86720c50f48cca0cf9.exe",
+    "sha256":  "8dc26a3418d84959a831255ebbfb0fbb5ddaf2d908021a9433ae46f1222a6057",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://claude.ai/download",
+    "executable":  "Claude.exe",
+    "desktop_entry":  {
+                          "name":  "Claude Desktop",
+                          "comment":  "Claude Desktop for Windows",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      },
+    "install_args":  [
+                         "--silent"
+                     ]
 }

@@ -1,21 +1,23 @@
-{
-  "name": "arduino-ide",
-  "version": "latest",
-  "description": "Open-source electronics prototyping IDE for Arduino boards",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/ArduinoSA/IDE/stable",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://www.arduino.cc",
-  "executable": "ArduinoSA.IDE.stable",
-  "desktop_entry": {
-    "name": "Arduino Ide",
-    "comment": "Open-source electronics prototyping IDE for Arduino boards",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "arduino-ide",
+    "version":  "2.3.11",
+    "description":  "Open-source electronics prototyping IDE for Arduino boards",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "msi",
+    "download_url":  "https://github.com/arduino/arduino-ide/releases/download/2.3.11/arduino-ide_2.3.11_Windows_64bit.msi",
+    "sha256":  "5a5c69bb46c4f3cfcd64400f02e0e5cef62ddda31a234d73856f36727914006f",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://www.arduino.cc",
+    "executable":  "C:\\Program Files\\Arduino IDE\\Arduino IDE.exe",
+    "desktop_entry":  {
+                          "name":  "Arduino Ide",
+                          "comment":  "Open-source electronics prototyping IDE for Arduino boards",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }

@@ -1,21 +1,23 @@
-{
-  "name": "fluxer",
-  "version": "latest",
-  "description": "Fluxer Desktop Application - Open-source chat and voice platform",
-  "maintainer": "hollowthemodder <hollowthemodder@users.noreply.github.com>",
-  "architecture": "x86_64",
-  "format": "winget",
-  "download_url": "https://winget.run/pkg/Fluxer/Fluxer",
-  "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-  "dependencies": [],
-  "homepage": "https://fluxer.app",
-  "executable": "Fluxer.Fluxer",
-  "desktop_entry": {
-    "name": "Fluxer",
-    "comment": "Fluxer Desktop Application - Open-source chat and voice platform",
-    "categories": [
-      "Utility"
-    ],
-    "terminal": false
-  }
+﻿{
+    "name":  "fluxer",
+    "version":  "2026.1220.165918",
+    "description":  "Fluxer Desktop Application - Open-source chat and voice platform",
+    "maintainer":  "hollowthemodder \u003chollowthemodder@users.noreply.github.com\u003e",
+    "architecture":  "x86_64",
+    "format":  "zip",
+    "download_url":  "https://github.com/fluxerapp/fluxer/releases/download/fluxer-release%402026.1220.165918/rexctl_2026.1220.165918_windows_amd64.zip",
+    "sha256":  "0e72695473dd577b217b8bf35d6446922277fd1dbe68630237b590eb99e7a05d",
+    "dependencies":  [
+
+                     ],
+    "homepage":  "https://fluxer.app",
+    "executable":  "rexctl.exe",
+    "desktop_entry":  {
+                          "name":  "Fluxer",
+                          "comment":  "Fluxer Desktop Application - Open-source chat and voice platform",
+                          "categories":  [
+                                             "Utility"
+                                         ],
+                          "terminal":  false
+                      }
 }
